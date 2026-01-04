@@ -1,0 +1,27 @@
+<view class="container">
+  <text class="title">节拍器</text>
+  
+  <!-- BPM调节按钮行 -->
+  <view class="bpm-control">
+    <button class="bpm-btn" bindtap="decreaseBpm10">-10</button>
+    <button class="bpm-btn" bindtap="decreaseBpm5">-5</button>
+    <text class="bpm-value">{{bpm}}</text>
+    <button class="bpm-btn" bindtap="increaseBpm5">+5</button>
+    <button class="bpm-btn" bindtap="increaseBpm10">+10</button>
+  </view>
+  
+  <!-- 计时器显示 -->
+  <view class="timer-display">
+    <text class="timer">{{timeDisplay}}</text>
+  </view>
+  
+  <!-- 开始按钮 -->
+  <view class="control-btn">
+    <button class="start-btn" bindtap="startMetronome">开始</button>
+  </view>
+  
+  <!-- 停止按钮 -->
+  <view class="control-btn">
+    <button class="stop-btn" bindtap="stopMetronome">停止</button>
+  </view>
+</view>
