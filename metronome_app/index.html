@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简单节拍器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>简单节拍器</h1>
+        
+        <div class="controls">
+            <label for="tempo">BPM (节拍/分钟):</label>
+            <input type="range" id="tempo" min="40" max="240" value="120">
+            <input type="number" id="tempo-input" min="40" max="240" value="120">
+            <span id="tempo-value">120</span>
+        </div>
+        
+        <div class="controls">
+            <label for="beats">每小节拍数:</label>
+            <select id="beats">
+                <option value="4">4拍 (4/4)</option>
+                <option value="3">3拍 (3/4)</option>
+                <option value="2">2拍 (2/4)</option>
+                <option value="6">6拍 (6/8)</option>
+            </select>
+        </div>
+        
+        <button id="start-stop">开始</button>
+        
+        <div class="beat-display">
+            <div id="current-beat">1</div>
+            <div id="next-beats"></div>
+        </div>
+        
+        <div class="sound-controls">
+            <label for="volume">音量:</label>
+            <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
